@@ -1,0 +1,23 @@
+Welcome to the final-project-final-project-team-2 wiki!
+The source code come from the app call The Fuck, an open source app which corrects your previous console command.
+
+Code size
+Language	files	blank	comment	code
+Python	391	3495	2208	10095 (4348 LOC function, 5625 LOC for test)
+Markdown	4	138	0	528
+XML	6	0	0	94
+YAML	2	6	0	68
+INI	1	2	0	8
+Bourne Shell	1	1	0	3
+SUM:	405	3642	2208	10796
+Latest releases: 3.30, 81 releases
+Opensource developed by volunteers, 156 contributors
+
+CI/CD system
+Build and version control system: Github
+CI: Using workflows of Github Actions to run test on push and pull request(It used to use travisci but then migrating to workflow from Jan)
+CD: For delivering, it uses the script in release.py to bump to new version, then upload package to Pypi
+Tools for style guide enforcement: flake8
+
+How developers work with system
+Developers will create pull request to the offical repostitory, author will review and consider to accept it
